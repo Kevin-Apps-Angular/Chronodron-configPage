@@ -1,0 +1,11 @@
+<div class="language-bar">
+    <button type="button" (click)="toggleLanguage()" [attr.aria-label]="
+      translate.currentLang() === 'pt-BR'
+        ? 'Change language to English'
+        : 'Mudar idioma para português'
+    ">
+        <img [src]="translate.currentLang() === 'pt-BR'
+            ? '/image/flags/us.svg'
+            : '/image/flags/br.svg'" alt="" aria-hidden="true">
+    </button>
+</div>

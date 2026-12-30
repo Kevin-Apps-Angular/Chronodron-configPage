@@ -1,0 +1,90 @@
+:host {
+  display: block;
+  width: min(100%, 340px);
+}
+.signin-card {
+  position: relative;
+  width: min(100%, 340px);
+  min-height: 390px;
+  border: 8px solid transparent;
+  border-radius: 52px;
+  background:
+    linear-gradient(rgb(16, 60, 148), #0a2b69) padding-box,
+    linear-gradient(
+      135deg,
+      #fff4b0 0%,
+      #f5a623 22%,
+      #ffdf70 42%,
+      #b87313 62%,
+      #ffe9a0 78%,
+      #d18a1c 100%
+    ) border-box;
+  box-shadow: 0 12px 18px rgb(0 0 0 / 30%);
+}
+
+.signin-card__logo {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 140px;
+  height: 140px;
+  object-fit: contain;
+  transform: translate(-50%, -50%);
+}
+
+.signin-card__content {
+  padding: 85px 24px 28px;
+}
+
+.app-title {
+  font-family: 'FonteChronodron', Impact, sans-serif;
+  font-weight: 700;
+  text-align: center;
+  color: #ffdf70;
+}
+
+.signin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin-top: 24px;
+}
+
+.signin-form input {
+  width: 100%;
+  min-height: 42px;
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 1px solid rgb(255 255 255 / 55%);
+  border-radius: 0;
+  outline: none;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+}
+
+.signin-form input::placeholder {
+  color: rgb(255 255 255 / 75%);
+  opacity: 1;
+}
+
+.signin-form input:focus {
+  border-bottom-color: #ffdf70;
+}
+
+.signin-form a {
+  text-decoration: none;
+  color: #f5a623;
+}
+
+.signin-form button {
+  min-height: 44px;
+  margin-top: 8px;
+  border: 0;
+  border-radius: 8px;
+  background: #f5a623;
+  color: #08265f;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}

@@ -1,0 +1,18 @@
+<section class="signin-card">
+
+    <img class="signin-card__logo" src="/image/icon.png" alt="Logo Chronodron">
+
+    <div class="signin-card__content">
+        <h1 class="app-title">{{ 'signin.title' | translate }}</h1>
+        <form class="signin-form">
+            <input id="username" name="username" type="text" autocomplete="username"
+                [placeholder]="'signin.username' | translate" required>
+            <input id="password" name="password" type="password" autocomplete="current-password"
+                [placeholder]="'signin.password' | translate" required>
+            <a href="#">{{ 'signin.forgotpass' | translate }}</a>
+            <button type="submit">{{ 'signin.submit' | translate }}</button>
+        </form>
+
+    </div>
+
+</section>

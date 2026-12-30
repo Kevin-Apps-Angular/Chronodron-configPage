@@ -1,0 +1,9 @@
+{
+    "signin": {
+        "title": "Chronodron",
+        "username": "Username",
+        "password": "Password",
+        "forgotpass": "Forget your password",
+        "submit": "Sign in"
+    }
+}
